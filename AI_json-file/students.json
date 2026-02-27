@@ -1,0 +1,42 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "firstName": "Anna",
+      "lastName": "Karlsson",
+      "age": 22,
+      "program": "Datavetenskap",
+      "courses": [
+        {
+          "code": "DV101",
+          "name": "Programmering 1",
+          "grade": "A"
+        },
+        {
+          "code": "DV102",
+          "name": "Databaser",
+          "grade": "B"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "firstName": "Erik",
+      "lastName": "Svensson",
+      "age": 24,
+      "program": "Systemutveckling",
+      "courses": [
+        {
+          "code": "SU201",
+          "name": "Webbutveckling",
+          "grade": "C"
+        },
+        {
+          "code": "SU202",
+          "name": "API-design",
+          "grade": "B"
+        }
+      ]
+    }
+  ]
+}

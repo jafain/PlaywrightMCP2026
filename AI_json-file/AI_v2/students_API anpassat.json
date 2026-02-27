@@ -1,0 +1,48 @@
+{
+  "status": "success",
+  "count": 2,
+  "data": [
+    {
+      "id": "stu_1001",
+      "firstName": "Anna",
+      "lastName": "Karlsson",
+      "email": "anna.karlsson@student.se",
+      "program": "Datavetenskap",
+      "year": 2,
+      "courses": [
+        {
+          "id": "DV101",
+          "name": "Programmering 1",
+          "credits": 7.5,
+          "grade": "A"
+        },
+        {
+          "id": "DV102",
+          "name": "Databaser",
+          "credits": 7.5,
+          "grade": "B"
+        }
+      ],
+      "createdAt": "2026-01-12T10:45:00Z",
+      "updatedAt": "2026-02-01T14:20:00Z"
+    },
+    {
+      "id": "stu_1002",
+      "firstName": "Erik",
+      "lastName": "Svensson",
+      "email": "erik.svensson@student.se",
+      "program": "Systemutveckling",
+      "year": 3,
+      "courses": [
+        {
+          "id": "SU201",
+          "name": "Webbutveckling",
+          "credits": 7.5,
+          "grade": "C"
+        }
+      ],
+      "createdAt": "2025-11-03T09:15:00Z",
+      "updatedAt": "2026-01-28T16:40:00Z"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": 1001,
+  "firstName": "Anna",
+  "lastName": "Svensson",
+  "email": "anna.svensson@testmail.se",
+  "age": 23,
+  "active": true,
+  "enrollmentDate": "2025-02-01",
+
+  "address": {
+    "street": "Storgatan 12",
+    "city": "Stockholm",
+    "postalCode": "11122",
+    "country": "Sweden"
+  },
+
+  "courses": [
+    {
+      "courseId": "JAVA101",
+      "courseName": "Java Programming",
+      "credits": 7.5,
+      "grade": "A"
+    },
+    {
+      "courseId": "REST201",
+      "courseName": "REST API Testing",
+      "credits": 5,
+      "grade": "B"
+    }
+  ],
+
+  "phoneNumbers": [
+    {
+      "type": "mobile",
+      "number": "+46701234567"
+    },
+    {
+      "type": "home",
+      "number": "081234567"
+    }
+  ],
+
+  "metadata": {
+    "createdBy": "system",
+    "createdAt": "2025-02-10T10:15:30Z",
+    "updatedAt": "2025-02-11T08:00:00Z"
+  }
+}
